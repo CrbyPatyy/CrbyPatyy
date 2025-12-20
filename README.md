@@ -9,7 +9,7 @@ Passionate about building scalable web applications and elegant digital experien
 - 🔭 Currently working on **web applications** and **digital solutions**
 - 🌱 Learning **Next.js**, **MERN Stack**, and **Data Analytics**
 - 💬 Ask me about **Web Development**, **IT Strategy**, or **Arduino Projects**
-- 🌐 Portfolio: [yourportfolio.com](https://patrick-dev-six.vercel.app/)
+- 🌐 Portfolio: [https://patrick-dev-six.vercel.app/](https://patrick-dev-six.vercel.app/)
 
 ## 🌐 Connect With Me
 
