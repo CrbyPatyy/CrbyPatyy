@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A6E3A1&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+PATRICK;Full-Stack+Developer;Building+Scalable+Web+Apps" alt="Typing SVG" />
 </div>
 
 # Hi, I'm Patrick 👋
